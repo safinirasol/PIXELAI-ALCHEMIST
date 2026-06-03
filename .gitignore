@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+.DS_Store
+.ipynb_checkpoints/
+.env
+
+# TensorFlow / Keras artifacts
+*.h5
+*.tflite
+
+# Jupyter
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
